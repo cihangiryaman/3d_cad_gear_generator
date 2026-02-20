@@ -123,51 +123,6 @@ GCG5/
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Python 3.10+
-- FreeCAD (portable version included)
-- MySQL Server (XAMPP recommended)
-- Node.js (optional, for development)
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/GCG5.git
-   cd GCG5
-   ```
-
-2. **Create virtual environment**
-   ```bash
-   python -m venv .venv
-   .venv\Scripts\activate  # Windows
-   source .venv/bin/activate  # Linux/Mac
-   ```
-
-3. **Install dependencies**
-   ```bash
-   pip install fastapi uvicorn mysql-connector-python pydantic python-jose bcrypt
-   ```
-
-4. **Setup MySQL database**
-   - Start MySQL server
-   - Create database named `Devdb`
-   - Create `users` table with columns: `id`, `username`, `email`, `password_hash`
-
-5. **Run the server**
-   ```bash
-   uvicorn backend.server:app --reload --host 0.0.0.0 --port 8000
-   ```
-
-6. **Access the application**
-   - Open `pages/index.html` in your browser
-   - Or serve with a local web server
-
----
-
 ## 📐 Gear Parameters
 
 | Parameter | Description | Range |
